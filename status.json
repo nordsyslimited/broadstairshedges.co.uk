@@ -1,8 +1,8 @@
 {
   "lastAuditAt": "2026-11-29T08:00:00Z",
   "auditStatus": "issues",
-  "issueCount": 16,
-  "note": "Morning audit 2026-11-29: 4 auto-fixes (sitemap hub + nest-check + bat-aware lastmod corrected to 2026-11-29; phytophthora noindex stub removed from sitemap again). New article reptiles-hedge-base-broadstairs-chalk.html passes all checks. No em-dashes, no banned filler. 16 carry-forward needs-review, no new items.",
+  "issueCount": 17,
+  "note": "Morning audit 2026-11-29: 4 auto-fixes (sitemap hub + nest-check + bat-aware lastmod corrected to 2026-11-29; phytophthora noindex stub removed from sitemap again). New article reptiles-hedge-base-broadstairs-chalk.html passes all checks. No em-dashes, no banned filler. 17 needs-review (16 carry-forward + 1 new: GA4 orphan branch jet/add-ga4-tag on this remote must be deleted).",
   "auditReport": "reports/2026-11-29-audit.md",
   "lastRun": "2026-11-29",
   "lastRunType": "morning-audit",
@@ -32,7 +32,8 @@
     "how-to/hedge-removal-grubbing-out-broadstairs.html: orphan article converted to redirect stub (not linked from hub, not in sitemap, noindex); editorial decision needed on publish or removal (carry-over 2026-10-24)",
     "how-to/bindweed-hedge-control-broadstairs.html: structural-angle violation — first h2 is 'Identify your bindweed first' (scene-setting/identification), Steps appears as second h2; procedural-first rule violated (carry-over 2026-11-21)",
     "Systematic missing og:title, og:description, og:url on non-article pages: about.html, contact.html, 404.html, privacy.html, work-with-us.html, thanks.html, areas/index.html, how-to/index.html, jobs/index.html, services/index.html, services/hedge-cutting.html, services/tree/index.html and 5 tree sub-pages; AGENTS.md requires og: properties on every page (carry-over 2026-11-21)",
-    "YouTube citations unverifiable: 9 unique video IDs cited in source lines across 10 articles; proxy blocks outbound YouTube oembed checks; manual spot-check recommended (carry-over 2026-11-26)"
+    "YouTube citations unverifiable: 9 unique video IDs cited in source lines across 10 articles; proxy blocks outbound YouTube oembed checks; manual spot-check recommended (carry-over 2026-11-26)",
+    "GA4 orphan branch on this remote: origin/jet/add-ga4-tag contains a commit installing GA4 tag G-MXMY0WM04D on all pages. No merge base with main (cross-contamination from canterburyhedges setup); cannot merge as-is. Branch should be deleted by repo owner. main is clean — no GA4 code present. (new 2026-11-29)"
   ],
   "resolvedIssues": [
     "sitemap.xml: how-to/ hub lastmod corrected 2026-11-28 → 2026-11-29 (reptiles nightly commit updated index). Fixed 2026-11-29.",
