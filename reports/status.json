@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-11-28",
+  "lastRun": "2026-11-29",
   "lastRunType": "nightly-content",
   "articlesShipped": [
     {
@@ -183,8 +183,15 @@
       "url": "/how-to/bat-aware-hedge-cutting-broadstairs.html",
       "title": "How to Check a Hedge for Bats Before Cutting in Broadstairs: Steps, Timing and the Habitats Regulations for CT10",
       "category": "Wildlife & timing"
+    },
+    {
+      "date": "2026-11-29",
+      "slug": "reptiles-hedge-base-broadstairs-chalk",
+      "url": "/how-to/reptiles-hedge-base-broadstairs-chalk.html",
+      "title": "How to Check a Hedge Base for Reptiles Before Cutting in Broadstairs: Slow Worms, Grass Snakes and WCA 1981 for CT10",
+      "category": "Wildlife & the law"
     }
   ],
-  "totalHowToArticles": 111,
+  "totalHowToArticles": 112,
   "status": "ok"
 }
