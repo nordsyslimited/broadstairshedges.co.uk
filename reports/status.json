@@ -190,8 +190,17 @@
       "url": "/how-to/reptiles-hedge-base-broadstairs-chalk.html",
       "title": "How to Check a Hedge Base for Reptiles Before Cutting in Broadstairs: Slow Worms, Grass Snakes and WCA 1981 for CT10",
       "category": "Wildlife & the law"
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "amphibians-hedge-base-broadstairs-chalk",
+      "url": "/how-to/amphibians-hedge-base-broadstairs-chalk.html",
+      "title": "How to Check a Hedge Base for Amphibians Before Cutting in Broadstairs: Great Crested Newts, Common Toads and the Habitats Regulations for CT10",
+      "category": "Wildlife & the law"
     }
   ],
-  "totalHowToArticles": 112,
+  "totalHowToArticles": 113,
+  "lastRun": "2026-11-30",
+  "lastRunType": "nightly-content",
   "status": "ok"
 }
