@@ -1,5 +1,6 @@
 {
-  "lastRun": "2026-11-29",
+  "site": "broadstairshedges.co.uk",
+  "lastRun": "2026-12-01",
   "lastRunType": "nightly-content",
   "articlesShipped": [
     {
@@ -197,10 +198,15 @@
       "url": "/how-to/amphibians-hedge-base-broadstairs-chalk.html",
       "title": "How to Check a Hedge Base for Amphibians Before Cutting in Broadstairs: Great Crested Newts, Common Toads and the Habitats Regulations for CT10",
       "category": "Wildlife & the law"
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "hedgehog-hibernation-hedge-base-broadstairs",
+      "url": "/how-to/hedgehog-hibernation-hedge-base-broadstairs.html",
+      "title": "How to Check a Hedge Base for Hibernating Hedgehogs Before Winter Clearance in Broadstairs: Steps for CT10",
+      "category": "Wildlife & the law"
     }
   ],
-  "totalHowToArticles": 113,
-  "lastRun": "2026-11-30",
-  "lastRunType": "nightly-content",
+  "totalHowToArticles": 114,
   "status": "ok"
 }
