@@ -205,8 +205,17 @@
       "url": "/how-to/hedgehog-hibernation-hedge-base-broadstairs.html",
       "title": "How to Check a Hedge Base for Hibernating Hedgehogs Before Winter Clearance in Broadstairs: Steps for CT10",
       "category": "Wildlife & the law"
+    },
+    {
+      "date": "2026-12-02",
+      "slug": "lawson-cypress-hedge-pruning-broadstairs",
+      "url": "/how-to/lawson-cypress-hedge-pruning-broadstairs.html",
+      "title": "How to Prune a Lawson's Cypress Hedge in Broadstairs: Timing, the No-Brown-Wood Rule and CT10 Notes",
+      "category": "Cutting and shaping technique"
     }
   ],
-  "totalHowToArticles": 114,
+  "totalHowToArticles": 115,
+  "lastRun": "2026-12-02",
+  "lastRunType": "nightly-content",
   "status": "ok"
 }
