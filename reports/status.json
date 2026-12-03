@@ -212,10 +212,17 @@
       "url": "/how-to/lawson-cypress-hedge-pruning-broadstairs.html",
       "title": "How to Prune a Lawson's Cypress Hedge in Broadstairs: Timing, the No-Brown-Wood Rule and CT10 Notes",
       "category": "Cutting and shaping technique"
+    },
+    {
+      "date": "2026-12-03",
+      "slug": "travellers-joy-clematis-vitalba-hedge-broadstairs",
+      "url": "/how-to/travellers-joy-clematis-vitalba-hedge-broadstairs.html",
+      "title": "How to Control Traveller's Joy in a Broadstairs Hedge: Dormant-Season Method for CT10",
+      "category": "Weed & climber control"
     }
   ],
-  "totalHowToArticles": 115,
-  "lastRun": "2026-12-02",
+  "totalHowToArticles": 116,
+  "lastRun": "2026-12-03",
   "lastRunType": "nightly-content",
   "status": "ok"
 }
