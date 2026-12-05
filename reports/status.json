@@ -1,16 +1,16 @@
 {
-  "lastRun": "2026-12-04",
+  "lastRun": "2026-12-05",
   "runType": "nightly-content",
   "articlesShipped": 1,
   "urls": [
-    "/how-to/hedge-sucker-removal-broadstairs.html"
+    "/how-to/tree-preservation-order-hedge-tree-broadstairs.html"
   ],
-  "topic": "Hedge sucker removal: blackthorn, cherry plum, suckering species CT10",
-  "sourceType": "written-UK (RHS, Ashridge Trees)",
+  "topic": "Tree Preservation Orders: consent application for TPO trees in Broadstairs/Thanet DC",
+  "sourceType": "written-UK (GOV.UK, Planning Portal, Thanet District Council)",
   "youtubeVideoFound": false,
   "proceduralFirstConfirmed": true,
   "wcaCalloutPresent": true,
   "sitemapUpdated": true,
   "hubIndexUpdated": true,
-  "relatedGuidesUpdated": ["blackthorn-hedge-pruning-broadstairs.html", "myrobalan-cherry-plum-hedge-pruning-broadstairs.html"]
+  "relatedGuidesUpdated": ["apply-permission-prune-trees-broadstairs-conservation-area.html"]
 }
