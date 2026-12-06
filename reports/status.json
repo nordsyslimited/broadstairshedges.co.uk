@@ -1,16 +1,16 @@
 {
-  "lastRun": "2026-12-05",
+  "lastRun": "2026-12-06",
   "runType": "nightly-content",
   "articlesShipped": 1,
   "urls": [
-    "/how-to/tree-preservation-order-hedge-tree-broadstairs.html"
+    "/how-to/hedge-interior-thinning-broadstairs.html"
   ],
-  "topic": "Tree Preservation Orders: consent application for TPO trees in Broadstairs/Thanet DC",
-  "sourceType": "written-UK (GOV.UK, Planning Portal, Thanet District Council)",
+  "topic": "Interior hedge thinning: targeted removal of crossing and dead branches to improve light and stop die-back",
+  "sourceType": "written-UK (RHS, Gardens Illustrated)",
   "youtubeVideoFound": false,
   "proceduralFirstConfirmed": true,
   "wcaCalloutPresent": true,
   "sitemapUpdated": true,
   "hubIndexUpdated": true,
-  "relatedGuidesUpdated": ["apply-permission-prune-trees-broadstairs-conservation-area.html"]
+  "relatedGuidesUpdated": ["hedge-cutting-technique-broadstairs.html", "overgrown-hedge-renovation-broadstairs.html"]
 }
