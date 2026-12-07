@@ -1,16 +1,16 @@
 {
-  "lastRun": "2026-12-06",
+  "lastRun": "2026-12-07",
   "runType": "nightly-content",
   "articlesShipped": 1,
   "urls": [
-    "/how-to/hedge-interior-thinning-broadstairs.html"
+    "/how-to/hedge-planting-spacing-broadstairs.html"
   ],
-  "topic": "Interior hedge thinning: targeted removal of crossing and dead branches to improve light and stop die-back",
-  "sourceType": "written-UK (RHS, Gardens Illustrated)",
+  "topic": "Hedge planting spacing and density: plants-per-metre guide by species and stock type for CT10 chalk soil, single vs double row decision",
+  "sourceType": "written-UK (Ashridge Trees, RHS, Hedges Direct, Grasslands, Met Office)",
   "youtubeVideoFound": false,
   "proceduralFirstConfirmed": true,
   "wcaCalloutPresent": true,
   "sitemapUpdated": true,
   "hubIndexUpdated": true,
-  "relatedGuidesUpdated": ["hedge-cutting-technique-broadstairs.html", "overgrown-hedge-renovation-broadstairs.html"]
+  "relatedGuidesUpdated": ["bare-root-hedge-planting-broadstairs.html", "chalk-soil-hedge-planting-preparation-broadstairs.html"]
 }
