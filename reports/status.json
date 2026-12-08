@@ -1,16 +1,16 @@
 {
-  "lastRun": "2026-12-07",
+  "lastRun": "2026-12-08",
   "runType": "nightly-content",
   "articlesShipped": 1,
   "urls": [
-    "/how-to/hedge-planting-spacing-broadstairs.html"
+    "/how-to/hedge-cutting-sloping-ground-broadstairs.html"
   ],
-  "topic": "Hedge planting spacing and density: plants-per-metre guide by species and stock type for CT10 chalk soil, single vs double row decision",
-  "sourceType": "written-UK (Ashridge Trees, RHS, Hedges Direct, Grasslands, Met Office)",
+  "topic": "Cutting a hedge on sloping ground: parallel/stepped/compensated-level top profile choice, string line setup on uneven terrain, access equipment for chalk-escarpment gardens in Broadstairs CT10",
+  "sourceType": "written-UK (RHS, Henchman, HSE)",
   "youtubeVideoFound": false,
   "proceduralFirstConfirmed": true,
   "wcaCalloutPresent": true,
   "sitemapUpdated": true,
   "hubIndexUpdated": true,
-  "relatedGuidesUpdated": ["bare-root-hedge-planting-broadstairs.html", "chalk-soil-hedge-planting-preparation-broadstairs.html"]
+  "relatedGuidesUpdated": ["hedge-cutting-technique-broadstairs.html"]
 }
