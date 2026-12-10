@@ -1,16 +1,15 @@
 {
-  "lastRun": "2026-12-09",
-  "runType": "nightly-content",
-  "articlesShipped": 1,
-  "urls": [
-    "/how-to/hedge-trimmer-blade-sharpening-broadstairs.html"
+  "lastRun": "2026-12-10",
+  "lastRunType": "nightly-content",
+  "articlesShipped": [
+    {
+      "date": "2026-12-10",
+      "slug": "hedge-hand-tool-sharpening-broadstairs",
+      "title": "How to Sharpen Hedge Shears, Loppers and Secateurs: Salt-Air Care for Broadstairs and CT10 Gardens",
+      "category": "Tool care",
+      "source": "RHS written guidance + Gardeners' World (YouTube egress unavailable, written sources used per INGESTION.md fallback)"
+    }
   ],
-  "topic": "Hedge trimmer blade sharpening mid-season: seven steps from power isolation to final oiling, with Broadstairs-specific notes on salt-air oxidation, coastal species sap and chalk dust",
-  "sourceType": "written-UK (Husqvarna UK, STIHL UK, Screwfix, Homes & Gardens)",
-  "youtubeVideoFound": false,
-  "proceduralFirstConfirmed": true,
-  "wcaCalloutPresent": true,
-  "sitemapUpdated": true,
-  "hubIndexUpdated": true,
-  "relatedGuidesUpdated": ["hedge-tool-care-end-of-season-broadstairs.html"]
+  "totalHowToArticles": 123,
+  "sitemapEntries": 122
 }
