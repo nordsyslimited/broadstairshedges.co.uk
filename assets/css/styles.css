@@ -363,3 +363,10 @@ div.foot-grid p.foot-tagline{color:#c7a671!important;opacity:1!important}
 div.container a.wa-btn{background-color:#17833f!important;background-image:none!important}
 div.grid.grid-2 a.btn.wa-btn-lg{background-color:#17833f!important;background-image:none!important}
 div.prose span.guarantee-pill{color:#c7a671!important;opacity:1!important}
+
+/* NAV-FIT 2026-12-23: keep the desktop menu on one row */
+@media (min-width: 1100px) {
+  html body nav.primary ul { flex-wrap: nowrap; gap: 1.05rem; column-gap: 1.05rem; }
+  html body nav.primary a { white-space: nowrap; }
+  html body header.site a.brand { white-space: nowrap; flex-shrink: 0; }
+}
