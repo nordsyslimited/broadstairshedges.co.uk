@@ -125,8 +125,8 @@ $plain = "New hedge enquiry, broadstairshedges.co.uk\n\n"
 // "hello@broadstairshedges.co.uk" (which forwards to nordsyslimited@gmail.com
 // via the cPanel forwarder).
 $payload = [
-    'from'     => 'Broadstairs Hedges <onboarding@resend.dev>',
-    'to'       => ['bluebucketuk@gmail.com'],
+    'from'     => 'Broadstairs Hedges <noreply@sandwichlawnmowing.co.uk>',
+    'to'       => ['nordsyslimited@gmail.com'],
     'reply_to' => $email,
     'subject'  => $subject,
     'html'     => $html,
